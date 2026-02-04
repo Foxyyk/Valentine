@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="mainContainer">
+      <h1>Will you be my Valentine? 💖</h1>
+      <div class="buttons">
+        <button id="yesBtn">Yes</button>
+        <button id="noBtn">No</button>
+      </div>
+    </div>
+    <div
+      class="container"
+      id="foreverContainer"
+      style="
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      "
+    >
+      <div class="forever-photo-circle">
+        <img
+          src="my-valentine.jpg"
+          alt="My Valentine"
+          class="circle-photo-img my-valentine-photo"
+        />
+      </div>
+      <div
+        class="forever-text"
+        style="
+          font-size: 2rem;
+          color: #d72660;
+          font-weight: bold;
+          text-align: center;
+        "
+      >
+        You will be my Valentine forever! 💘 I love you so much! 😍
+      </div>
+    </div>
+    <canvas
+      id="fireworks"
+      style="
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 1000;
+        pointer-events: none;
+      "
+    ></canvas>
+    <script src="script.js"></script>
+  </body>
+</html>
